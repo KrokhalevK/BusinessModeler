@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BusinessModeler.Core/BusinessModeler.Core.csproj" />
+  <Project Path="BusinessModeler.ViewModels/BusinessModeler.ViewModels.csproj" />
+  <Project Path="BusinessModeler/BusinessModeler.csproj" />
+</Solution>

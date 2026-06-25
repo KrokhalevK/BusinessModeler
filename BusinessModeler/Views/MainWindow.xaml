@@ -1,0 +1,42 @@
+﻿<Window
+    xmlns:views="clr-namespace:BusinessModeler.Views"
+    x:Class="BusinessModeler.Views.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="{Binding Title}"
+    Height="900"
+    Width="1600">
+
+    <Window.InputBindings>
+
+        <KeyBinding Key="Delete"
+                Command="{Binding Diagram.DeleteSelectedCommand}" />
+
+        <KeyBinding Key="A"
+                Modifiers="Control"
+                Command="{Binding Diagram.SelectAllCommand}" />
+
+    </Window.InputBindings>
+
+    <DockPanel>
+
+        <ToolBar DockPanel.Dock="Top">
+
+            <Button Content="Добавить блок"
+        Command="{Binding Diagram.AddNodeCommand}" />
+
+            <Separator/>
+
+            <Button Content="Выделение"
+        Command="{Binding Diagram.SelectToolCommand}" />
+
+            <Button Content="Стрелка"
+        Command="{Binding Diagram.ConnectorToolCommand}" />
+
+        </ToolBar>
+
+        <views:DiagramCanvas DataContext="{Binding Diagram}" />
+
+    </DockPanel>
+
+</Window>
